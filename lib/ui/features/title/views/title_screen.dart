@@ -7,7 +7,7 @@ class TitleScreen extends StatelessWidget {
   void _onStartPressed(BuildContext context) {
     ScaffoldMessenger.of(context)
       ..hideCurrentSnackBar()
-      ..showSnackBar(const SnackBar(content: Text('ダンジョン探索モードはこれから実装予定です。')));
+      ..showSnackBar(const SnackBar(content: Text('ダンジョン探索モードは実装予定')));
   }
 
   @override
