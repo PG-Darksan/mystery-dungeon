@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="ja">
 <head>
   <!--
     If you are serving your web app in a path other than the root, change the
@@ -17,8 +17,31 @@
   <base href="$FLUTTER_BASE_HREF">
 
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mystery Dungeon — 開発中のダンジョン探索ローグライクRPG</title>
+  <meta name="description" content="Flutterで開発中の、不思議のダンジョン系のダンジョン探索ローグライクRPG。Android・iOS・Web向けで、現在はタイトル画面だけを公開している。非公式の個人制作で、スパイク・チュンソフトとは関係ない">
+  <link rel="canonical" href="https://mystery-dungeon.hisator-notebook.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mystery Dungeon — 開発中のダンジョン探索ローグライクRPG">
+  <meta property="og:description" content="Flutterで開発中の、不思議のダンジョン系のダンジョン探索ローグライクRPG。Android・iOS・Web向けで、現在はタイトル画面だけを公開している。非公式の個人制作で、スパイク・チュンソフトとは関係ない">
+  <meta property="og:url" content="https://mystery-dungeon.hisator-notebook.com/">
+  <meta property="og:site_name" content="Mystery Dungeon">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://mystery-dungeon.hisator-notebook.com/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Mystery Dungeon",
+    "url": "https://mystery-dungeon.hisator-notebook.com/",
+    "description": "Flutterで開発中のダンジョン探索ローグライクRPG（現在はタイトル画面のみ）",
+    "inLanguage": "ja"
+  }
+  </script>
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A Mystery Dungeon roguelike RPG built with Flutter for Android, iOS, and Web.">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
@@ -29,10 +52,9 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>Mystery Dungeon</title>
   <link rel="manifest" href="manifest.json">
 </head>
-<body>
+<body style="background:#121620">
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
@@ -41,6 +63,18 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
+  <!-- JS が動く前と検索エンジン向けの概要。Flutter の最初の描画で消す -->
+  <main id="static-summary" style="max-width:36em;margin:15vh auto 0;padding:0 24px;font-family:system-ui,sans-serif;color:#c9d1e0;background:#121620;text-align:center;line-height:1.7">
+    <h1 style="font-size:1.8rem;margin:0 0 12px;color:#ffffff">Mystery Dungeon</h1>
+    <p style="margin:0 0 12px">Flutter で開発中のダンジョン探索ローグライク RPG（Android / iOS / Web）。現在はタイトル画面だけを公開している</p>
+    <p style="margin:0;font-size:0.8rem;color:#8b93a7">非公式の個人制作。「不思議のダンジョン」は株式会社スパイク・チュンソフトの商標で、本作は同社とは関係ない</p>
+  </main>
+  <script>
+    window.addEventListener("flutter-first-frame", function () {
+      var el = document.getElementById("static-summary");
+      if (el) el.remove();
+    });
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
