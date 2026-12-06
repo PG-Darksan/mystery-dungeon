@@ -54,6 +54,14 @@ class TitleScreen extends StatelessWidget {
                     icon: const Icon(Icons.play_arrow_rounded),
                     label: const Text('冒険をはじめる'),
                   ),
+                  const SizedBox(height: 32),
+                  Text(
+                    '非公式の個人制作。「不思議のダンジョン」は株式会社スパイク・チュンソフトの商標で、本作は同社とは関係ない',
+                    textAlign: TextAlign.center,
+                    style: theme.textTheme.bodySmall?.copyWith(
+                      color: colorScheme.onSurfaceVariant,
+                    ),
+                  ),
                 ],
               ),
             ),
